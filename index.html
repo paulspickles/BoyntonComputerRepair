@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boynton Computer Repair</title>
+<meta name="claude:search" content="A website for a local computer repair and tech support shop in Boynton Beach, Florida. Visitors read the services, see the opening hours with an open-now marker, and call or send a message. It has a bold timetable look in white, black and signal red, with a line drawing of a laptop on a repair bench.">
+<meta name="description" content="Timely, affordable computer repair and tech support in Boynton Beach, FL. Open 7 days, 8 am to 8 pm. Call 561-866-3035.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23d10027'/%3E%3Cpath d='M9 22l9-9m-2-3a4 4 0 0 1 6 5l-3-1-1 1 1 3a4 4 0 0 1-5-6' stroke='white' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="top">
+ <div class="wrap bar">
+  <a class="logo" href="index.html" aria-label="Boynton Computer Repair, home">
+   <i aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><path d="M5 19l8-8"/><path d="M14.5 4.5a4.5 4.5 0 0 1 5 5.8l-2.6-.9-1.6 1.6.9 2.6a4.5 4.5 0 0 1-5.8-5"/></svg></i>
+   <span>Boynton Computer Repair<small>Boynton Beach, Florida</small></span>
+  </a>
+  <nav class="main" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="index.html#services">Services</a><a href="page-blog-posts/index.html">News</a><a href="general-policy/index.html">Policies</a><a href="contact-us-now/index.html">Contact</a></nav>
+  <a class="btn red" href="tel:+15618663035">Call 561-866-3035</a>
+ </div>
+</header>
+<main id="main">
+
+<style>
+.hero{padding:clamp(40px,6vw,80px) 0 clamp(32px,4vw,56px)}
+.hg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1 span{display:block;font-stretch:125%}
+.hero .lead{font-size:21px;margin-bottom:28px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.art{width:100%;height:auto;max-height:520px}
+.art .ln{stroke:var(--ink)}.art .paper{fill:var(--bg)}.art .scr{fill:var(--soft)}.art .redf{fill:var(--redbg)}.art .track{fill:light-dark(#d9d9d9,#333)}
+.art text{fill:var(--ink);font-family:Archivo,Arial,sans-serif;font-weight:800}
+.art .t1{font-size:20px}.art .t2{font-size:15px;fill:var(--red)}.art .t3{font-size:26px;font-stretch:112%}.art .t4{font-size:13px;font-weight:500}
+.art .fill{transform-origin:182px 244px;animation:load 4s ease-in-out infinite}
+.art .tick{stroke-dasharray:60;animation:tick 4s ease-in-out infinite}
+.art .spark{animation:blink 2s steps(2) infinite}
+@keyframes load{0%{transform:scaleX(0)}55%,100%{transform:scaleX(1)}}
+@keyframes tick{0%,50%{stroke-dashoffset:60}70%,100%{stroke-dashoffset:0}}
+@keyframes blink{50%{opacity:.15}}
+@media(max-width:860px){.hg{grid-template-columns:minmax(0,1fr)}.art{max-height:360px}}
+.tt{border-top:8px solid var(--line);border-bottom:3px solid var(--line)}
+.tt .wrap{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:24px;align-items:center;padding-block:20px}
+.tt h2{font-size:22px;margin:0}.tt p{margin:4px 0 0;font-weight:700}
+.tt p.is-open{color:var(--red)}
+.tt ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+.tt li{padding:10px 8px;border-left:1px solid var(--line);text-align:center}
+.tt abbr{display:block;text-decoration:none;font-weight:700;color:var(--grey)}
+.tt li b{font:800 clamp(18px,2.4vw,30px)/1.1 var(--wide);font-stretch:112%}
+.tt li.today{background:var(--redbg);color:#fff}.tt li.today abbr{color:#fff}
+@media(max-width:760px){.tt .wrap{grid-template-columns:minmax(0,1fr)}.tt li{padding:8px 2px}.tt abbr{font-size:14px}}
+.svc ul{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}
+.svc li{border-top:3px solid var(--line);padding:20px 0 12px;display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:16px}
+.svc li p{color:var(--grey);margin:0}
+.svc li:hover h3{color:var(--red)}
+@media(max-width:960px){.svc ul{grid-template-columns:minmax(0,1fr)}}@media(max-width:560px){.svc li{grid-template-columns:minmax(0,1fr);gap:4px}}
+.how{background:#0b0b0b;color:#fff;border-top-color:#0b0b0b}
+.how .lead{color:#cfcfcf}
+.steps{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.steps li{border-top:8px solid #fff;padding:20px 28px 8px 0;position:relative}
+.steps li:last-child{border-top-color:#ff4d5e}
+.steps b{display:block;font:800 clamp(64px,8vw,110px)/1 var(--wide);font-stretch:112%;color:#fff}
+.steps li:last-child b{color:#ff4d5e}
+.steps p{color:#d6d6d6}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}.steps li{padding-right:0}}
+.know dl{margin:40px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.know dl>div{border-top:3px solid var(--line);border-left:1px solid var(--line);padding:18px 20px 8px}
+.know dl>div:first-child{border-left:0;padding-left:0}
+.know dt{font:800 clamp(36px,4.4vw,58px)/1 var(--wide);font-stretch:112%}
+.know dl>div:nth-child(4) dt{color:var(--red)}
+.know dd{margin:10px 0 0;color:var(--grey)}
+@media(max-width:900px){.know dl{grid-template-columns:repeat(2,minmax(0,1fr))}.know dl>div:nth-child(3){border-left:0;padding-left:0}}
+@media(max-width:480px){.know dl{grid-template-columns:minmax(0,1fr)}.know dl>div{border-left:0;padding-left:0}}
+.news ul{list-style:none;margin:40px 0 28px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.news li{border-top:3px solid var(--line);padding-top:16px}
+.news time{display:block;font-weight:700;color:var(--red);margin-bottom:8px}
+.news li p{color:var(--grey);margin:0}
+@media(max-width:900px){.news ul{grid-template-columns:minmax(0,1fr)}}
+.rev{border-top:3px solid var(--line);padding:28px 0 0;display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+.rev p{margin:0;font:800 clamp(22px,2.6vw,30px)/1.2 var(--wide);font-stretch:108%;max-width:30ch}
+</style>
+<section class="hero" aria-labelledby="h1">
+ <div class="wrap hg">
+  <div>
+   <h1 id="h1">Computer trouble?<span>We fix it in Boynton Beach.</span></h1>
+   <p class="lead">Timely, affordable computer repair, tech support and setup for homes and small businesses. Open every day of the week, 8 am to 8 pm.</p>
+   <div class="cta">
+    <a class="btn red" href="tel:+15618663035">Call 561-866-3035</a>
+    <a class="btn" href="#contact">Send us a message</a>
+   </div>
+  </div>
+  <svg class="art" viewBox="0 0 560 470" role="img" aria-label="Drawing of an open laptop on a repair bench, its screen showing a finished repair, with a screwdriver and a repair tag">
+ <g class="ln">
+  <line x1="0" y1="404" x2="560" y2="404" stroke-width="10"/>
+  <rect x="122" y="96" width="300" height="250" rx="12" class="paper" stroke-width="7"/>
+  <rect x="142" y="116" width="260" height="210" class="scr" stroke="none"/>
+  <path d="M82 398 L462 398 L438 352 L106 352 Z" class="paper" stroke-width="7" stroke-linejoin="round"/>
+  <line x1="236" y1="376" x2="308" y2="376" stroke-width="6" stroke-linecap="round"/>
+  <path d="M420 120 C 470 120, 480 150, 486 176" stroke-width="3" fill="none"/>
+ </g>
+ <circle cx="272" cy="176" r="34" class="redf"/>
+ <path class="tick" d="M256 177 l11 11 l22 -24" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+ <rect x="182" y="236" width="180" height="16" class="track"/>
+ <rect x="182" y="236" width="180" height="16" class="redf fill"/>
+ <text x="272" y="288" text-anchor="middle" class="t1">Repair complete</text>
+ <g transform="rotate(14 500 230)">
+  <path d="M470 176 h62 v118 h-62 z" class="paper ln" stroke-width="4"/>
+  <circle cx="501" cy="192" r="6" class="ln" fill="none" stroke-width="3"/>
+  <text x="501" y="232" text-anchor="middle" class="t2">OPEN</text>
+  <text x="501" y="262" text-anchor="middle" class="t3">8–8</text>
+  <text x="501" y="282" text-anchor="middle" class="t4">7 days</text>
+ </g>
+ <g transform="rotate(-8 90 380)">
+  <rect x="18" y="372" width="70" height="24" rx="6" class="redf"/>
+  <line x1="88" y1="384" x2="170" y2="384" class="ln" stroke-width="6" stroke-linecap="round"/>
+ </g>
+ <g class="spark ln" stroke-width="5" stroke-linecap="round">
+  <line x1="96" y1="70" x2="112" y2="86"/><line x1="70" y1="112" x2="92" y2="112"/><line x1="112" y1="44" x2="112" y2="64"/>
+ </g>
+</svg>
+ </div>
+</section>
+
+<section class="tt" aria-labelledby="tt-h">
+ <div class="wrap">
+  <div><h2 id="tt-h">Open 7 days a week</h2><p data-status>Monday to Sunday, 8 am to 8 pm</p></div>
+  <ol aria-label="Opening hours, 8 am to 8 pm every day"><li data-day="Mon"><abbr title="Monday">Mon</abbr><b>8–8</b></li><li data-day="Tue"><abbr title="Tuesday">Tue</abbr><b>8–8</b></li><li data-day="Wed"><abbr title="Wednesday">Wed</abbr><b>8–8</b></li><li data-day="Thu"><abbr title="Thursday">Thu</abbr><b>8–8</b></li><li data-day="Fri"><abbr title="Friday">Fri</abbr><b>8–8</b></li><li data-day="Sat"><abbr title="Saturday">Sat</abbr><b>8–8</b></li><li data-day="Sun"><abbr title="Sunday">Sun</abbr><b>8–8</b></li></ol>
+ </div>
+</section>
+
+<section class="sec svc" id="services" aria-labelledby="svc-h" style="border-top:0">
+ <div class="wrap">
+  <h2 id="svc-h">What we fix</h2>
+  <p class="lead">Desktops, laptops and everything around them. If it plugs in and it is giving you trouble, call us and ask.</p>
+  <ul><li><h3>Slow or won't turn on</h3><p>Startup problems, freezing, blue screens and computers that take forever. We find the cause and fix it.</p></li><li><h3>Viruses, pop-ups and scams</h3><p>Virus and malware removal, scary pop-up warnings, and help if someone got into your computer.</p></li><li><h3>Broken parts</h3><p>Cracked screens, sticky keyboards, worn-out batteries, failing hard drives and loose charging ports.</p></li><li><h3>Your files, safe</h3><p>Backups, moving everything to a new computer, and getting files off a machine that stopped working.</p></li><li><h3>Wi-Fi, printers and devices</h3><p>Weak Wi-Fi, printers that won't print, email, phones and tablets set up and talking to each other.</p></li><li><h3>New computer help</h3><p>Advice before you buy, custom-built computers, and a new machine set up and ready to use.</p></li><li><h3>Security cameras and home theater</h3><p>Smart doorbells, cameras and sensors, and home theater systems mounted, wired and set up.</p></li><li><h3>Business tech support</h3><p>Updates, backups and staff security training that keep a small office running and protected.</p></li></ul>
+ </div>
+</section>
+
+<section class="sec how" aria-labelledby="how-h">
+ <div class="wrap">
+  <h2 id="how-h">How a repair works</h2>
+  <p class="lead">No tech talk and no runaround. Three simple steps.</p>
+  <ol class="steps">
+   <li><b>1</b><h3>Tell us what is wrong</h3><p>Call 561-866-3035 or send a message. Describe the problem in your own words. That is all we need to get started.</p></li>
+   <li><b>2</b><h3>We get it working</h3><p>Our local team tracks down the problem and fixes it, and explains what we did in plain English.</p></li>
+   <li><b>3</b><h3>You check it, then pay</h3><p>Make sure everything works the way you want before you pay. Your satisfaction comes first.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section class="sec know" aria-labelledby="know-h">
+ <div class="wrap">
+  <h2 id="know-h">Good to know before you book</h2>
+  <p class="lead">The short version of our policies. The full details are on our <a href="general-policy/index.html">General Policy</a> page.</p>
+  <dl>
+   <div><dt>7 days</dt><dd>Open every day, 8 am to 8 pm, weekends included.</dd></div>
+   <div><dt>1 hour</dt><dd>Need to cancel or move an appointment? Let us know at least one hour ahead.</dd></div>
+   <div><dt>$45</dt><dd>Fee for a missed appointment that was not cancelled or moved in time.</dd></div>
+   <div><dt>3–12%</dt><dd>Card surcharge, depending on how you pay.</dd></div>
+  </dl>
+ </div>
+</section>
+
+<section class="sec news" aria-labelledby="news-h">
+ <div class="wrap">
+  <h2 id="news-h">Tech news from our team</h2>
+  <ul><li><time datetime="2026-10-08">October 8, 2026</time><h3>How patch management and employee training prevent 90 percent of small business ransomware attacks</h3><p>Most attacks on small businesses come from automated bots looking for easy targets. Turning on automatic updates and giving staff regular phishing training are two of the cheapest ways to shut that door.</p></li><li><time datetime="2026-07-29">July 29, 2026</time><h3>Bring the cinema experience home: professional home theater installation</h3><p>We set up home theaters with clean wiring, properly calibrated picture and sound, and a licensed, insured local team doing the work.</p></li><li><time datetime="2026-07-29">July 29, 2026</time><h3>Trust reliable experts to install your smart home security system</h3><p>Cameras, video doorbells and sensors, mounted, wired and set up for you, for homes from West Palm Beach to Lake Worth.</p></li></ul>
+  <a class="btn" href="page-blog-posts/index.html">See all news</a>
+  <div class="rev" style="margin-top:48px">
+   <p>Happy with your repair? A Google review helps your neighbors find us.</p>
+   <a class="btn red" href="https://www.google.com/maps/place//@26.3974255,-80.4482804,10z/data=!3m1!4b1!4m3!3m2!1s0x88d8df5137f313e5:0x71633ab6bea1182e!12e1" target="_blank" rel="noopener">Leave a Google review<span class="sr"> (opens in a new tab)</span></a>
+  </div>
+ </div>
+</section>
+
+<section class="sec contact" id="contact" aria-labelledby="ct-title">
+ <div class="wrap cg">
+  <div>
+   <h2 id="ct-title">Let's get your computer fixed</h2>
+   <p class="lead">A phone call is the fastest way to reach us. Prefer to write? Send a message and we will get back to you.</p>
+   <a class="callcard" href="tel:+15618663035"><span>Call us, 7 days a week</span><b>561-866-3035</b></a>
+   <ul class="facts">
+    <li><b>Where</b><span>Boynton Beach Blvd, Boynton Beach, FL 33426</span></li>
+    <li><b>Hours</b><span>Monday to Sunday, 8 am to 8 pm</span></li>
+    <li><b>Right now</b><span data-status>Monday to Sunday, 8 am to 8 pm</span></li>
+   </ul>
+  </div>
+  <form class="msg" id="contactForm" action="https://api.web3forms.com/submit" method="POST" novalidate>
+   <input type="hidden" name="access_key" value="e197d166-48d8-42ce-9154-bfdcbda431cd">
+   <input type="hidden" name="subject" value="New message from boyntoncomputerrepair.com">
+   <input type="hidden" name="from_name" value="Boynton Computer Repair website">
+   <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+   <div class="row2">
+    <div><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
+    <div><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
+   </div>
+   <div><label for="email">Email <span class="hint">(optional)</span></label><input id="email" name="email" type="email" autocomplete="email"></div>
+   <div><label for="help">What do you need help with?</label>
+    <select id="help" name="help_with">
+     <option>Computer is slow or will not turn on</option>
+     <option>Virus, pop-ups or a scam</option>
+     <option>Broken screen, keyboard or other part</option>
+     <option>Saving or moving my files</option>
+     <option>Wi-Fi, printer or device setup</option>
+     <option>Help buying or setting up a new computer</option>
+     <option>Security cameras or home theater</option>
+     <option>Business computers</option>
+     <option>Something else</option>
+    </select>
+   </div>
+   <div><label for="msg">Tell us a little more</label><textarea id="msg" name="message" rows="4" required></textarea></div>
+   <label class="agree" for="agree"><input id="agree" name="agreed_to_policies" type="checkbox" value="Yes" required><span>I have read and agree to the <a href="privacy-policy/index.html">Privacy Policy</a>, <a href="general-policy/index.html">General Policy</a> and <a href="terms-and-conditions/index.html">Terms and Conditions</a>.</span></label>
+   <button class="btn red" type="submit">Send message</button>
+   <p id="formMsg" role="status" aria-live="polite"></p>
+  </form>
+ </div>
+</section>
+
+</main>
+<footer>
+ <div class="wrap">
+  <div class="fg">
+   <div>
+    <h3>Boynton Computer Repair</h3>
+    <p>Timely, affordable computer repair and tech support in Boynton Beach.</p>
+    <a class="big" href="tel:+15618663035">561-866-3035</a>
+   </div>
+   <div><h3>Visit</h3><p>Boynton Beach Blvd<br>Boynton Beach, FL 33426</p></div>
+   <div><h3>Hours</h3><p>Monday to Sunday<br>8:00 am to 8:00 pm</p></div>
+   <div><h3>Pages</h3><ul>
+    <li><a href="page-blog-posts/index.html">News</a></li>
+    <li><a href="contact-us-now/index.html">Contact us</a></li>
+    <li><a href="general-policy/index.html">General policy</a></li>
+    <li><a href="privacy-policy/index.html">Privacy policy</a></li>
+    <li><a href="terms-and-conditions/index.html">Terms and conditions</a></li>
+   </ul></div>
+  </div>
+  <div class="legal"><span>&copy; <span data-year>2026</span> Boynton Computer Repair, operated by LiquidComputerz LLC</span><span>Part of the LiquidComputerz family of local tech services</span></div>
+ </div>
+</footer>
+<script src="site.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
